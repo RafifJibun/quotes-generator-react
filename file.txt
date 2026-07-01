@@ -1,1 +1,2 @@
-Tes, ini dari branch utama
+Main : Tes, ini dari branch utama
+fitur-baru : Tes, ini dari branch fitur-baru
