@@ -1,1 +1,2 @@
 Baris 1
+FIX BUG PENTING
