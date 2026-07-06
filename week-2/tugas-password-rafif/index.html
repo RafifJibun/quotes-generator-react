@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Password Generator</h1>
+        <section class="generator">
+            <div class="form-group">
+                <label for="length">Character Length</label>
+                <input type="number" id="length" min="1" max="80" value="">
+                <small>(Max 80)</small>
+            </div>
+
+            <div class="options">
+                <label>
+                    <input type="checkbox" id="lowercase">
+                    Lower Case
+                </label>
+                <label>
+                    <input type="checkbox" id="uppercase">
+                    Upper Case
+                </label>
+                <label>
+                    <input type="checkbox" id="number">
+                    Number
+                </label>
+                <label>
+                    <input type="checkbox" id="symbol">
+                    Symbol
+                </label>
+            </div>
+
+            <button id="generate-btn">Generate Password</button>
+
+        </section>
+
+        <section class="result">
+            <label for="password">Result</label>
+            <textarea id="password" readonly></textarea>
+            <button id="copy-btn">Copy</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
