@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(
+        90deg,
+        #EEF0FF 0%,
+        #FDFDFD 50%,
+        #EEFDFC 100%
+    );
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding-top: 58px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 44px;
+}
+
+.logo {
+    font-family:"Poppins", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #121629;
+}
+
+.signup-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 112px;
+    height: 44px;
+    padding: 10px 25px;
+    border: 1px solid #00000033;
+    border-radius: 3px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #121629;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    max-width: 653px;
+    margin: 0 auto;
+    padding-top: 120px;
+}
+
+.hero h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    text-align: center;
+    color: #121629;
+}
+
+.hero p{
+    max-width: 553px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 32px;
+    text-align: center;
+    color:#00000099;
+}
+
+.hero buttons{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.primary-btn {
+    background: #001AFF;
+    color: white;
+    padding: 12px 17px;
+    border-radius: 100px;
+    box-shadow: 0 15px 30px 0 #001AFF33;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.secondary-btn {
+    padding: 12px 17px;
+    border-radius: 100px;
+    color: #001AFF;
+    text-decoration: underline;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.featured-jobs {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    margin-top: 120px;
+    padding-bottom: 80px;
+}
+
+.featured-jobs h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #121629;
+}
+
+.job-list {
+    display: flex;
+    gap: 30px;
+}
+
+.job-card{
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+    border-radius: 8px;
+    background: white;
+    box-shadow:0 4px 15px rgba(0,0,0,.05);
+}
+
+.job-card.active{
+    background: #001AFF;
+    color: white;
+    box-shadow: 0 30px 60px rgba(0,26,255,.1);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon img {
+    object-fit: contain;
+}
+
+.icon.figma {
+    background: white;
+}
+
+.icon.facebook {
+    background: #1877F2;
+}
+
+.icon.vercel {
+    background: #121629;
+}
+
+.icon.figma img {
+    width: 22px;
+    height: 33px;
+}
+
+.icon.facebook img {
+    width: 30px;
+    height: 30px;
+}
+
+.icon.vercel img {
+    width: 30px;
+    height: 26px;
+}
+
+.job-info{
+    display:flex;
+    flex-direction:column;
+}
+
+.job-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #121629;
+}
+
+.job-card.active .job-info h3 {
+    color: white;
+}
+
+.job-info span {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(18, 22, 41, .6);
+}
+
+.job-card.active .job-info span {
+    color: rgba(255, 255, 255, .8);
+}
+
+.job-description{
+    font-size: 16px;
+    line-height: 30px;
+    color: rgba(18, 22, 41, .6);
+}
+
+.job-card.active .job-description{
+    color: rgba(255, 255, 255, .8);
+}
+
+.divider{
+    border: none;
+    height: 1px;
+    background: #E5E5E5;
+}
+
+.job-card.active .divider{
+    background: #FFFFFF26;
+}
+
+.card-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.badge{
+    padding: 5px 15px;
+    border-radius: 100px;
+    background: #F2F2F2;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.job-card.active .badge{
+    background: #FFFFFF26;
+    color: white;
+}
+
+.salary{
+    font-size: 14px;
+    font-weight: 600;
+    color: #121629;
+}
+
+.job-card.active .salary{
+    color: white;
+}
