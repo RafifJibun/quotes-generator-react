@@ -10,32 +10,22 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    /* Menggunakan background solid putih/terang agar mirip dengan referensi */
     background: #f8fafc; 
 }
 
 .container {
     width: 100%;
-    max-width: 600px; /* Lebih fleksibel di layar kecil */
+    max-width: 600px;
     background: white;
     padding: 40px;
     border-radius: 16px;
-    
-    /* Mengubah text-align menjadi left sesuai gambar referensi */
     text-align: left; 
-    
-    /* Border tipis gelap seperti di gambar */
     border: 2px solid #1e293b; 
-    
-    /* Shadow lembut untuk efek kedalaman modern */
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-    
-    /* Menggunakan flexbox agar tombol bisa otomatis terdorong ke kanan bawah */
     display: flex;
     flex-direction: column;
 }
 
-/* Jika ada h1 (judul), kita buat stylish tapi tetap clean */
 h1 {
     font-size: 28px;
     color: #1e293b;
@@ -59,25 +49,19 @@ blockquote {
     font-weight: 400;
 }
 
-/* Membungkus tombol agar bergeser ke kanan bawah secara otomatis */
 button {
     align-self: flex-end; 
     padding: 12px 24px;
     border: none;
     border-radius: 8px;
-    
-    /* Warna tombol gelap (hampir hitam) sesuai gambar referensi */
     background: #1e293b; 
     color: white;
     font-size: 14px;
     font-weight: 500;
     cursor: pointer;
-    
-    /* Transisi halus saat tombol di-hover */
     transition: all 0.2s ease;
 }
 
-/* Efek interaktif saat tombol didekati mouse */
 button:hover {
     background: #0f172a;
     transform: translateY(-1px);
